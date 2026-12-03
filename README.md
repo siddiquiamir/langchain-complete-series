@@ -31,7 +31,7 @@ uv run main.py
 | # | Folder | Video Topic & Key Concepts |
 | :-: | :--- | :--- |
 | 01 | [`01_overview_and_setup`](./01_overview_and_setup) | **LangChain v1 Overview, Architecture & Setup** (`Agent = Model + Harness`, `uv` + VS Code, package layout) |
-| 02 | `02_models_and_providers` | **Models & Providers** (`init_chat_model`, OpenAI, Anthropic, Gemini, Ollama, Batching & Multimodal) |
+| 02 | [`02_models_and_providers`](./02_models_and_providers) | **Models & Providers** (`init_chat_model`, Gemini, OpenAI, Anthropic, Parameters, `.invoke()`, `.stream()`, `.batch()`, Token Usage & Multimodal) |
 | 03 | `03_messages_and_prompts` | **Messages, System Prompts & Content Blocks** (`SystemMessage`, `HumanMessage`, `AIMessage`, `ToolMessage`) |
 | 04 | `04_structured_output` | **Structured Output with Pydantic** (`response_format`, Provider vs Tool-Calling Strategy & Error Handling) |
 | 05 | `05_tools_and_tool_calling` | **Tools & Tool Calling** (`@tool`, Pydantic Schemas, Prebuilt Tools & Dynamic Tool Selection) |
