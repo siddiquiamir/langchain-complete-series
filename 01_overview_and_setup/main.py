@@ -9,9 +9,10 @@ from langchain.chat_models import init_chat_model
 load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 # Switch providers in 1 line — LangChain v1 unifies all of them under init_chat_model():
-MODEL_ID = "google_genai:gemini-4-neon"      # Needs GOOGLE_API_KEY
-# MODEL_ID = "openai:gpt-6.2-sol"            # Needs OPENAI_API_KEY
-# MODEL_ID = "anthropic:claude-opus-5-5"     # Needs ANTHROPIC_API_KEY
+MODEL_ID = "google_genai:gemini-4-hydrogen"   # Free Tier ($0) — Needs GOOGLE_API_KEY
+# MODEL_ID = "google_genai:gemini-4-neon"     # Paid Gemini Tier — Needs GOOGLE_API_KEY
+# MODEL_ID = "openai:gpt-6.2-sol"             # OpenAI — Needs OPENAI_API_KEY
+# MODEL_ID = "anthropic:claude-opus-5-5"      # Anthropic Claude — Needs ANTHROPIC_API_KEY
 
 
 def get_framework_info(topic: str) -> str:
@@ -34,7 +35,8 @@ def get_framework_info(topic: str) -> str:
 
 
 def main() -> None:
-    model = init_chat_model(MODEL_ID, temperature=0)
+    print(f"Running with {MODEL_ID}...\n")
+    model = init_chat_model(MODEL_ID)
 
     agent = create_agent(
         model=model,
