@@ -67,7 +67,10 @@ def main() -> None:
             content=[
                 {
                     "type": "text",
-                    "text": "Which quarter had the highest revenue and what was its value? Reply in one short sentence.",
+                    "text": (
+                        "Which quarter had the highest revenue and its value? "
+                        "Reply in one short sentence."
+                    ),
                 },
                 {
                     "type": "image",
