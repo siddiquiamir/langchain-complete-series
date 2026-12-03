@@ -15,7 +15,7 @@ Each episode lives in its own numbered folder (`01_...` through `30_...`) with a
 git clone https://github.com/siddiquiamir/langchain-complete-series.git
 cd langchain-complete-series
 
-# 2. Configure environment variables (or use local Ollama with $0 API keys)
+# 2. Configure your API key in .env (supports Gemini 4 Neon, GPT-6.2 Sol, or Claude Opus 5.5)
 cp .env.example .env
 
 # 3. Run any episode folder (example: Episode 01)
@@ -30,7 +30,7 @@ uv run main.py
 
 | # | Folder | Video Topic & Key Concepts |
 | :-: | :--- | :--- |
-| 01 | `01_overview_and_setup` | **LangChain v1 Overview, Architecture & Setup** (`Agent = Model + Harness`, `uv` + VS Code, package layout) |
+| 01 | [`01_overview_and_setup`](./01_overview_and_setup) | **LangChain v1 Overview, Architecture & Setup** (`Agent = Model + Harness`, `uv` + VS Code, package layout) |
 | 02 | `02_models_and_providers` | **Models & Providers** (`init_chat_model`, OpenAI, Anthropic, Gemini, Ollama, Batching & Multimodal) |
 | 03 | `03_messages_and_prompts` | **Messages, System Prompts & Content Blocks** (`SystemMessage`, `HumanMessage`, `AIMessage`, `ToolMessage`) |
 | 04 | `04_structured_output` | **Structured Output with Pydantic** (`response_format`, Provider vs Tool-Calling Strategy & Error Handling) |
