@@ -37,7 +37,7 @@ uv run main.py
 | 05 | [`05_tools_and_tool_calling`](./05_tools_and_tool_calling) | **Tools & Tool Calling** (`@tool`, Pydantic Schemas, Prebuilt Tools & Dynamic Tool Selection) |
 | 06 | [`06_first_agent_create_agent`](./06_first_agent_create_agent) | **Building Your First Agent with `create_agent`** (Core Agent Loop & Harness) |
 | 07 | [`07_streaming_and_events`](./07_streaming_and_events) | **Streaming & Event Streaming** (Token Streaming, Tool Calls, Reasoning Tokens & Custom Updates) |
-| 08 | `08_short_term_memory` | **Short-Term Memory** (Conversation Threads, Checkpointers, Trimming & Custom State) |
+| 08 | [`08_short_term_memory`](./08_short_term_memory) | **Short-Term Memory** (Conversation Threads, Checkpointers, Trimming & Custom State) |
 | 09 | `09_long_term_memory` | **Long-Term Memory** (Cross-Session Stores, Namespaces, Reading & Writing Memories from Tools) |
 | 10 | `10_runtime_and_context_engineering` | **Runtime & Context Engineering** (Static Runtime Context vs Dynamic State) |
 | 11 | `11_prebuilt_middleware` | **Prebuilt Middleware** (Model/Tool Retries, Fallbacks, Model Router, Call Limits, Summarization & Context Editing) |
