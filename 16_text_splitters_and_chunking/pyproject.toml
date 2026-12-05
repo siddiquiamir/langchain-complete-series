@@ -1,0 +1,15 @@
+[project]
+name = "langchain-ep16-text-splitters-chunking"
+version = "0.1.0"
+description = "Episode 16: Text Splitters & Chunking Strategies (Recursive, Token, Markdown & Small-to-Big)"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.0",
+    "langchain-text-splitters>=1.0.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-openai>=0.3.0",
+    "langchain-anthropic>=0.3.0",
+    "tiktoken>=0.7.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+]
