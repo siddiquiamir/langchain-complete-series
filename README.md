@@ -50,7 +50,7 @@ uv run main.py
 | 18 | [`18_vector_databases`](./18_vector_databases) | **Vector Databases / Vector Stores** (InMemory, Chroma, FAISS, Qdrant & PGVector — Indexing & Similarity Search) |
 | 19 | [`19_retrievers_and_optimization`](./19_retrievers_and_optimization) | **Retrievers & Retrieval Optimization** (Metadata Filtering, Query Transformation, Hybrid Search, MMR & Reranking) |
 | 20 | [`20_rag_two_step_pipeline`](./20_rag_two_step_pipeline) | **RAG Part 1: 2-Step RAG Pipeline From Scratch** (Deterministic Retrieve → Generate with Citations) |
-| 21 | `21_rag_agentic_and_hybrid` | **RAG Part 2: Agentic RAG & Hybrid RAG** (Letting Agents Decide When & How to Search) |
+| 21 | [`21_rag_agentic_and_hybrid`](./21_rag_agentic_and_hybrid) | **RAG Part 2: Agentic RAG & Hybrid RAG** (Letting Agents Decide When & How to Search) |
 | 22 | [`22_mcp_integration`](./22_mcp_integration) | **Model Context Protocol (`langchain.mcp` & `MCPAdapter`)** (Tools, Transports, Connections & Auth) |
 | 23 | [`23_multi_agent_subagents`](./23_multi_agent_subagents) | **Multi-Agent Pattern 1: Subagents** (Supervisor Delegating to Specialized Subagents) |
 | 24 | [`24_multi_agent_handoffs_routers_skills`](./24_multi_agent_handoffs_routers_skills) | **Multi-Agent Pattern 2: Handoffs, Routers & On-Demand Skills** |
