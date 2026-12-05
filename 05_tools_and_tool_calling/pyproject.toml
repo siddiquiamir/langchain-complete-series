@@ -1,0 +1,14 @@
+[project]
+name = "langchain-ep05-tools-calling"
+version = "0.1.0"
+description = "Episode 05: Tools & Tool Calling (@tool, Pydantic args_schema, Prebuilt Tools & Dynamic Tool Selection)"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.0",
+    "langchain-community>=0.3.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-openai>=0.3.0",
+    "langchain-anthropic>=0.3.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+]
