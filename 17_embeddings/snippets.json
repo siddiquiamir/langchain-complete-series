@@ -1,0 +1,6 @@
+[
+  "LangChain embeddings convert text into dense float vectors that capture semantic meaning.",
+  "Vector databases index embeddings so similarity search finds relevant RAG context fast.",
+  "Matryoshka representation learning lets Gemini shrink embeddings from 3072 to 256 dims.",
+  "Fresh espresso shots require finely ground coffee beans brewed under nine bars of pressure."
+]

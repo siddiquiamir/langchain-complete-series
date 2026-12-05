@@ -46,7 +46,7 @@ uv run main.py
 | 14 | `14_human_in_the_loop` | **Human-in-the-Loop (HITL)** (Approve, Edit & Reject Risky Tool Calls with Interrupts) |
 | 15 | [`15_document_loaders`](./15_document_loaders) | **Document Loaders** (PDFs, Web Pages, CSVs, Markdown, Directory Loaders & Document Metadata) |
 | 16 | [`16_text_splitters_and_chunking`](./16_text_splitters_and_chunking) | **Text Splitters & Chunking Strategies** (Recursive, Token, Structure-Aware, Semantic & Small-to-Big) |
-| 17 | `17_embeddings` | **Embeddings Explained & Implemented** (OpenAI, Gemini, HuggingFace & Free Local Ollama Embeddings) |
+| 17 | [`17_embeddings`](./17_embeddings) | **Embeddings Explained & Implemented** (OpenAI, Gemini, HuggingFace & Free Local Ollama Embeddings) |
 | 18 | `18_vector_databases` | **Vector Databases / Vector Stores** (InMemory, Chroma, FAISS, Qdrant & PGVector — Indexing & Similarity Search) |
 | 19 | `19_retrievers_and_optimization` | **Retrievers & Retrieval Optimization** (Metadata Filtering, Query Transformation, Hybrid Search, MMR & Reranking) |
 | 20 | `20_rag_two_step_pipeline` | **RAG Part 1: 2-Step RAG Pipeline From Scratch** (Deterministic Retrieve → Generate with Citations) |
