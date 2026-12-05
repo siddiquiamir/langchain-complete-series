@@ -44,7 +44,7 @@ uv run main.py
 | 12 | [`12_custom_middleware`](./12_custom_middleware) | **Custom Middleware** (`@before_model`, `@after_model`, `@wrap_tool_call`, `@dynamic_prompt` & Custom State) |
 | 13 | `13_guardrails` | **Guardrails** (Built-in PII Detection/Redaction + Custom Input & Output Safety Guardrails) |
 | 14 | `14_human_in_the_loop` | **Human-in-the-Loop (HITL)** (Approve, Edit & Reject Risky Tool Calls with Interrupts) |
-| 15 | `15_document_loaders` | **Document Loaders** (PDFs, Web Pages, CSVs, Markdown, Directory Loaders & Document Metadata) |
+| 15 | [`15_document_loaders`](./15_document_loaders) | **Document Loaders** (PDFs, Web Pages, CSVs, Markdown, Directory Loaders & Document Metadata) |
 | 16 | `16_text_splitters_and_chunking` | **Text Splitters & Chunking Strategies** (Recursive, Token, Structure-Aware, Semantic & Small-to-Big) |
 | 17 | `17_embeddings` | **Embeddings Explained & Implemented** (OpenAI, Gemini, HuggingFace & Free Local Ollama Embeddings) |
 | 18 | `18_vector_databases` | **Vector Databases / Vector Stores** (InMemory, Chroma, FAISS, Qdrant & PGVector — Indexing & Similarity Search) |

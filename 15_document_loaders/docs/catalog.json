@@ -1,0 +1,14 @@
+[
+  {
+    "id": "rag-01",
+    "topic": "Metadata Filtering",
+    "summary": "Attach tenant, source, and category metadata at load time for fast pre-filtering.",
+    "tag": "rag"
+  },
+  {
+    "id": "rag-02",
+    "topic": "Lazy Loading",
+    "summary": "Stream documents one by one with lazy_load() instead of loading gigabytes into RAM.",
+    "tag": "ingestion"
+  }
+]

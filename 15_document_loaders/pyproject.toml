@@ -1,0 +1,14 @@
+[project]
+name = "langchain-ep15-document-loaders"
+version = "0.1.0"
+description = "Episode 15: Document Loaders (Text, Directory, CSV, Custom BaseLoader & Metadata)"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.0",
+    "langchain-community>=0.4.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-openai>=0.3.0",
+    "langchain-anthropic>=0.3.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+]

@@ -1,0 +1,5 @@
+model_id,provider,context_window,tier
+google_genai:gemini-3.5-flash-lite,Google,1048576,free
+google_genai:gemini-4-neon,Google,2097152,paid
+openai:gpt-6.2-sol,OpenAI,1000000,paid
+anthropic:claude-opus-5-5,Anthropic,1000000,paid
