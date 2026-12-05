@@ -1,0 +1,32 @@
+[
+  {
+    "id": "doc-1",
+    "topic": "MMR Diversity",
+    "text": "Maximal Marginal Relevance (MMR) balances query relevance against inter-chunk diversity to avoid near-duplicate results."
+  },
+  {
+    "id": "doc-2",
+    "topic": "MMR Fetch Pool",
+    "text": "Setting fetch_k=4 and lambda_mult=0.5 lets MMR pick diverse chunks from a wider semantic candidate pool."
+  },
+  {
+    "id": "doc-3",
+    "topic": "BM25 Keyword Match",
+    "text": "BM25 exact lexical retrieval shines on error codes like ERR-429-QUOTA, SKU identifiers, and rare acronyms."
+  },
+  {
+    "id": "doc-4",
+    "topic": "Hybrid RRF Fusion",
+    "text": "Reciprocal Rank Fusion (RRF) merges sparse BM25 keyword ranks with dense vector ranks using score 1/(60+rank)."
+  },
+  {
+    "id": "doc-5",
+    "topic": "Query Expansion",
+    "text": "Multi-query transformation rewrites ambiguous user questions into three focused search angles to boost recall."
+  },
+  {
+    "id": "doc-6",
+    "topic": "Cross-Encoder Rerank",
+    "text": "Reranking scores the top retrieved candidates jointly with the query before passing compact context to the LLM."
+  }
+]
