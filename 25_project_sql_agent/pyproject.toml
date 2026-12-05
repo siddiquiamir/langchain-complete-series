@@ -1,0 +1,12 @@
+[project]
+name = "langchain-ep25-project-sql-agent"
+version = "0.1.0"
+description = "Episode 25: Real-World Project 1 - Safe SQL Database Agent From Scratch"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-openai>=0.3.0",
+    "langchain-anthropic>=0.3.0",
+    "python-dotenv>=1.0.0",
+]
