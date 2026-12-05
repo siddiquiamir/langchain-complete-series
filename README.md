@@ -55,7 +55,7 @@ uv run main.py
 | 23 | `23_multi_agent_subagents` | **Multi-Agent Pattern 1: Subagents** (Supervisor Delegating to Specialized Subagents) |
 | 24 | `24_multi_agent_handoffs_routers_skills` | **Multi-Agent Pattern 2: Handoffs, Routers & On-Demand Skills** |
 | 25 | [`25_project_sql_agent`](./25_project_sql_agent) | **Real-World Project 1: Safe SQL Database Agent From Scratch** |
-| 26 | `26_project_data_analysis_agent` | **Real-World Project 2: Data Analysis Agent From Scratch** (`create_agent` + Middleware) |
+| 26 | [`26_project_data_analysis_agent`](./26_project_data_analysis_agent) | **Real-World Project 2: Data Analysis Agent From Scratch** (`create_agent` + Middleware) |
 | 27 | `27_project_voice_agent` | **Real-World Project 3: Voice AI Agent with LangChain** (STT → Agent → TTS) |
 | 28 | `28_testing_agents` | **Testing LangChain Agents** (Offline Unit Tests with Fake Chat Models + Integration Tests) |
 | 29 | `29_evals_studio_observability` | **Agent Evals, LangSmith Studio & Production Observability** |

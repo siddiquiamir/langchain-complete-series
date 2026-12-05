@@ -1,0 +1,7 @@
+quarter,region,product,units,unit_price
+Q1,North,AgentKit,120,49.0
+Q1,West,VectorDB,85,99.0
+Q2,North,AgentKit,160,49.0
+Q2,East,EvalSuite,70,129.0
+Q2,West,AgentKit,140,49.0
+Q3,East,VectorDB,110,99.0
