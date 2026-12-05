@@ -39,7 +39,7 @@ uv run main.py
 | 07 | [`07_streaming_and_events`](./07_streaming_and_events) | **Streaming & Event Streaming** (Token Streaming, Tool Calls, Reasoning Tokens & Custom Updates) |
 | 08 | [`08_short_term_memory`](./08_short_term_memory) | **Short-Term Memory** (Conversation Threads, Checkpointers, Trimming & Custom State) |
 | 09 | [`09_long_term_memory`](./09_long_term_memory) | **Long-Term Memory** (Cross-Session Stores, Namespaces, Reading & Writing Memories from Tools) |
-| 10 | `10_runtime_and_context_engineering` | **Runtime & Context Engineering** (Static Runtime Context vs Dynamic State) |
+| 10 | [`10_runtime_and_context_engineering`](./10_runtime_and_context_engineering) | **Runtime & Context Engineering** (Static Runtime Context vs Dynamic State) |
 | 11 | `11_prebuilt_middleware` | **Prebuilt Middleware** (Model/Tool Retries, Fallbacks, Model Router, Call Limits, Summarization & Context Editing) |
 | 12 | `12_custom_middleware` | **Custom Middleware** (`@before_model`, `@after_model`, `@wrap_tool_call`, `@dynamic_prompt` & Custom State) |
 | 13 | `13_guardrails` | **Guardrails** (Built-in PII Detection/Redaction + Custom Input & Output Safety Guardrails) |
