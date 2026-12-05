@@ -59,7 +59,7 @@ uv run main.py
 | 27 | [`27_project_voice_agent`](./27_project_voice_agent) | **Real-World Project 3: Voice AI Agent with LangChain** (STT → Agent → TTS) |
 | 28 | [`28_testing_agents`](./28_testing_agents) | **Testing LangChain Agents** (Offline Unit Tests with Fake Chat Models + Integration Tests) |
 | 29 | [`29_evals_studio_observability`](./29_evals_studio_observability) | **Agent Evals, LangSmith Studio & Production Observability** |
-| 30 | `30_frontend_streaming_and_deployment` | **Frontend Streaming, Generative UI & Production Deployment** (Bridge to LangGraph Series) |
+| 30 | [`30_frontend_streaming_and_deployment`](./30_frontend_streaming_and_deployment) | **Frontend Streaming, Generative UI & Production Deployment** (Bridge to LangGraph Series) |
 
 ---
 
