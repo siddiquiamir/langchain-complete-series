@@ -1,0 +1,32 @@
+[
+  {
+    "title": "InMemoryVectorStore",
+    "category": "local",
+    "year": 2026,
+    "content": "InMemoryVectorStore ships inside langchain-core for fast prototyping, cosine search, and JSON dump/load persistence."
+  },
+  {
+    "title": "Chroma Vector Store",
+    "category": "local",
+    "year": 2026,
+    "content": "Chroma runs embedded on disk or client-server with rich metadata filtering via langchain-chroma."
+  },
+  {
+    "title": "FAISS Index",
+    "category": "local",
+    "year": 2026,
+    "content": "FAISS provides blazing in-process C++ approximate nearest neighbor indexing for dense vectors."
+  },
+  {
+    "title": "Qdrant Engine",
+    "category": "production",
+    "year": 2026,
+    "content": "Qdrant offers Rust-powered HNSW vector search with payload filtering and quantization at scale."
+  },
+  {
+    "title": "PGVector Postgres",
+    "category": "production",
+    "year": 2026,
+    "content": "PGVector adds HNSW and IVFFlat vector indexes directly inside PostgreSQL alongside relational SQL joins."
+  }
+]
