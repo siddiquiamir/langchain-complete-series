@@ -35,7 +35,7 @@ uv run main.py
 | 03 | [`03_messages_and_prompts`](./03_messages_and_prompts) | **Messages, System Prompts & Content Blocks** (`SystemMessage`, `HumanMessage`, `AIMessage`, `ToolMessage`) |
 | 04 | [`04_structured_output`](./04_structured_output) | **Structured Output with Pydantic** (`response_format`, Provider vs Tool-Calling Strategy & Error Handling) |
 | 05 | [`05_tools_and_tool_calling`](./05_tools_and_tool_calling) | **Tools & Tool Calling** (`@tool`, Pydantic Schemas, Prebuilt Tools & Dynamic Tool Selection) |
-| 06 | `06_first_agent_create_agent` | **Building Your First Agent with `create_agent`** (Core Agent Loop & Harness) |
+| 06 | [`06_first_agent_create_agent`](./06_first_agent_create_agent) | **Building Your First Agent with `create_agent`** (Core Agent Loop & Harness) |
 | 07 | `07_streaming_and_events` | **Streaming & Event Streaming** (Token Streaming, Tool Calls, Reasoning Tokens & Custom Updates) |
 | 08 | `08_short_term_memory` | **Short-Term Memory** (Conversation Threads, Checkpointers, Trimming & Custom State) |
 | 09 | `09_long_term_memory` | **Long-Term Memory** (Cross-Session Stores, Namespaces, Reading & Writing Memories from Tools) |
