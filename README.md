@@ -41,7 +41,7 @@ uv run main.py
 | 09 | [`09_long_term_memory`](./09_long_term_memory) | **Long-Term Memory** (Cross-Session Stores, Namespaces, Reading & Writing Memories from Tools) |
 | 10 | [`10_runtime_and_context_engineering`](./10_runtime_and_context_engineering) | **Runtime & Context Engineering** (Static Runtime Context vs Dynamic State) |
 | 11 | [`11_prebuilt_middleware`](./11_prebuilt_middleware) | **Prebuilt Middleware** (Model/Tool Retries, Fallbacks, Model Router, Call Limits, Summarization & Context Editing) |
-| 12 | `12_custom_middleware` | **Custom Middleware** (`@before_model`, `@after_model`, `@wrap_tool_call`, `@dynamic_prompt` & Custom State) |
+| 12 | [`12_custom_middleware`](./12_custom_middleware) | **Custom Middleware** (`@before_model`, `@after_model`, `@wrap_tool_call`, `@dynamic_prompt` & Custom State) |
 | 13 | `13_guardrails` | **Guardrails** (Built-in PII Detection/Redaction + Custom Input & Output Safety Guardrails) |
 | 14 | `14_human_in_the_loop` | **Human-in-the-Loop (HITL)** (Approve, Edit & Reject Risky Tool Calls with Interrupts) |
 | 15 | `15_document_loaders` | **Document Loaders** (PDFs, Web Pages, CSVs, Markdown, Directory Loaders & Document Metadata) |
