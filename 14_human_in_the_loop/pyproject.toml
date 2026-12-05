@@ -1,0 +1,12 @@
+[project]
+name = "langchain-ep14-human-in-the-loop"
+version = "0.1.0"
+description = "Episode 14: Human-in-the-Loop (Approve, Edit & Reject Risky Tool Calls with Interrupts)"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-openai>=0.3.0",
+    "langchain-anthropic>=0.3.0",
+    "python-dotenv>=1.0.0",
+]
